@@ -30,13 +30,14 @@ I'm a full-stack software engineer based in Cairo, Egypt with a background in Ma
 
 ### Open Source Contributions
 
-* Chromium - Migrated the `MediaStreamAudioDestination` Web Audio test from `audit.js` to `testharness.js`, submitted as a GSoC proposal and merged by the core Web Audio team.
-<br>
-<a href="https://chromium-review.googlesource.com/c/chromium/src/+/6432955">🔗 Gerrit CL #6432955</a> ·
-<a href="https://github.com/chromium/chromium/commit/9d8781880cc2573e145a9ba071b44b525b907b41">🔗 GitHub Mirror Commit</a>
-* Django - Built a working prototype migrating Django's Selenium-based integration tests to Playwright — including a multi-browser CLI flag and <code>assertNoAccessibilityViolations()</code> — submitted as a GSoC 2026 proposal.
-<br>
-<a href="https://github.com/kerollosy/django/tree/gsoc-playwright">🔗 Fork / Prototype</a>
+- **Chromium** — Migrated the `MediaStreamAudioDestination` Web Audio test from `audit.js` to `testharness.js`, submitted as a GSoC proposal and merged by the core Web Audio team.
+
+  - 🔗 [Gerrit CL #6432955](https://chromium-review.googlesource.com/c/chromium/src/+/6432955)
+  - 🔗 [GitHub Mirror Commit](https://github.com/chromium/chromium/commit/9d8781880cc2573e145a9ba071b44b525b907b41)
+
+- **Django** — Built a working prototype migrating Django's Selenium-based integration tests to Playwright, including a multi-browser CLI flag and `assertNoAccessibilityViolations()`, submitted as a GSoC 2026 proposal.
+
+  - 🔗 [Fork / Prototype](https://github.com/kerollosy/django/tree/gsoc-playwright)
 
 ---
 
