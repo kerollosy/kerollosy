@@ -2,11 +2,11 @@
 
 # Hi, I'm Kerollos Emad 👋
 
-<h3 align="center">Full-Stack Software Engineer | Open Source Contributor | Competitive Programmer</h3>
+<h3 align="center">AI Backend Engineer | Open Source Contributor | Competitive Programmer</h3>
 
-I'm a full-stack software engineer based in Cairo, Egypt with a background in Mathematics and Computer Science. I focus on architecting robust systems, data-intensive applications, predictive models, AI solutions, and automating the tedious stuff. When I'm not shipping code, I'm usually playing chess, reading, or exploring new technologies.
+I'm an AI Backend Engineer based in Cairo, Egypt with a background in Computer Science and Artificial Intelligence. I focus on architecting scalable Python APIs, agentic LLM systems, cloud ML pipelines, and automating the tedious stuff. When I'm not shipping code, I'm usually playing chess, reading, or exploring new technologies.
 
-🎓 CS & AI @ Helwan University
+💼 AI Backend Engineer @ Limitless Labs · 🎓 CS & AI @ Helwan University · 🏆 EOI Bronze Medalist & ECPC Finalist
 
 </div>
 
@@ -23,7 +23,7 @@ I'm a full-stack software engineer based in Cairo, Egypt with a background in Ma
 ### 🔧 Technologies & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,kotlin,flask,fastapi,django,postgres,pytorch,mongodb,redis,aws,docker,git,linux,&theme=dark&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,js,kotlin,django,fastapi,flask,postgres,redis,sklearn,tensorflow,azure,aws,docker,sqlite,git,linux&theme=dark&perline=8" />
 </div>
 
 ---
@@ -35,22 +35,24 @@ I'm a full-stack software engineer based in Cairo, Egypt with a background in Ma
   - 🔗 [Gerrit CL #6432955](https://chromium-review.googlesource.com/c/chromium/src/+/6432955)
   - 🔗 [GitHub Mirror Commit](https://github.com/chromium/chromium/commit/9d8781880cc2573e145a9ba071b44b525b907b41)
 
-- **Django** — Built a working prototype migrating Django's Selenium-based integration tests to Playwright, including a multi-browser CLI flag and `assertNoAccessibilityViolations()`, submitted as a GSoC 2026 proposal.
+- **SongSync** — Contributed and maintained a Musixmatch lyrics backend integration adding synced, unsynced, and multilingual lyrics support alongside existing providers in Kotlin.
 
-  - 🔗 [Fork / Prototype](https://github.com/kerollosy/django/tree/gsoc-playwright)
+  - 🔗 [PR #88 — Add Musixmatch API Integration](https://github.com/Lambada10/SongSync/pull/88)
+  - 🔗 [PR #210 — Musixmatch is back!](https://github.com/Lambada10/SongSync/pull/210)
 
 ---
 
 ### Featured Projects
 
 
+* **[StockSense](https://github.com/Yosef-Ibrahim/StockSales)** - End-to-end 16-day retail demand forecasting & procurement decision-support system (DEPI Microsoft ML Capstone) on 125.5M+ records — Direct Multi-Horizon LightGBM on Azure Databricks Serverless (0.5925 NWRMSLE, -13.4% vs. baseline), ADLS Gen2 Medallion Lakehouse, FastAPI DuckDB RAG assistant, and Power BI/Dash dashboards
+* **[HR Attrition Agent](https://github.com/kerollosy/hr-attrition-agent)** - Multi-tool Agentic AI HR assistant built with LangGraph (bounded 5-iteration loop, multi-provider LLMs, JSONL tracing), orchestrating a Scikit-Learn attrition classifier, ChromaDB local ONNX vector RAG store, and Dockerized Neo4j knowledge graph with Rich CLI, Streamlit UI, and 39 pytest tests
+* **[QReate](https://qreate-black.vercel.app/)** - End-to-end customizable QR code generation platform with real-time scan analytics — 12,500+ active users, 50,000+ custom QR codes, and 1.5M+ tracked scans
+* **[timedinput](https://github.com/kerollosy/timedinput)** - Cross-platform Python library with 200k+ PyPI downloads providing non-blocking, timeout-enabled user input with zero dependencies and full support for POSIX, Windows, and Jupyter Notebooks
 * **GEM Network Dashboard** - Real-time WiFi client density heatmap for the Grand Egyptian Museum — FastAPI + React/TypeScript, interfacing with an Aruba/HPE wireless controller
 * **[Resume Information Extraction System](https://github.com/kerollosy/Cloud-Project)** - AI microservice that extracts structured candidate data from PDF/TXT resumes using a custom LoRA fine-tuned Transformer, with a hybrid AI + RegEx pipeline deployed on AWS (EC2, S3, ELB, CloudWatch)
 * **[Coverdle](https://github.com/kerollosy/coverdle)** - Daily album-cover guessing game — Flask, PostgreSQL, and Redis backend with an admin control panel
-* **[timedinput](https://github.com/kerollosy/timedinput)** - Python module, with 190k+ downloads, providing a robust timeout mechanism for user inputs, with full support for modern interactive environments like Jupyter Notebooks and VS Code
 * **[sndsync](https://github.com/kerollosy/sndsync)** - Client-server application for synchronizing audio and System Media Transport Controls between a PC (Python) and an Android device (Java)
-* **[QReate](https://qreate-black.vercel.app/)** - Customizable QR code generation and management system with scan tracking and analytics
-* **VideoSync** - Selenium-based tool automating scheduled video uploads across YouTube, Facebook, and Instagram
 * **Loan Management System** - Django REST API for investors, borrowers, loans, offers, and automated daily payment processing
 
 ---
